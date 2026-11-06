@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO: title and description for this business -->
+  <title>[Business name] | [What it does] in [Town]</title>
+  <meta name="description" content="[One plain sentence: what the business does, where, and the one action to take.]">
+  <meta property="og:title" content="[Business name]">
+  <meta property="og:description" content="[Same plain sentence as the description.]">
+  <!-- TODO: add a 1200x630 image at images/share.jpg -->
+  <meta property="og:image" content="images/share.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#main">[Business name]</a>
+      <!-- TODO: the one action that matters most -->
+      <a class="button" href="#contact">[Book / Call / Visit]</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">[What the business does, in a customer's words]</h1>
+        <p class="lede">[One specific line: who it is for, where, and what makes it different.]</p>
+        <div class="actions">
+          <a class="button" href="#contact">[Main action]</a>
+          <a class="button button--quiet" href="#services">[Second action, optional]</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">[What we offer]</h2>
+        <ul class="services">
+          <li>
+            <h3>[Service or product]</h3>
+            <p>[One or two real sentences. Prices if the client wants them shown.]</p>
+          </li>
+          <li>
+            <h3>[Service or product]</h3>
+            <p>[One or two real sentences.]</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">[About]</h2>
+        <p>[Two or three sentences in the owner's voice. The signature detail goes here or in the hero.]</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container details">
+        <div>
+          <h2 id="contact-title">[Visit or get in touch]</h2>
+          <dl>
+            <dt>Hours</dt><dd>[Mon to Fri, 8am to 5pm]</dd>
+            <dt>Address</dt><dd>[Street, Town]</dd>
+            <dt>Phone</dt><dd><a href="tel:+10000000000">[(000) 000-0000]</a></dd>
+            <dt>Email</dt><dd><a href="mailto:[email]">[email]</a></dd>
+          </dl>
+        </div>
+        <!-- TODO: /forms-and-payments adds a working form here, or delete this block -->
+        <div>
+          <p>[Contact form goes here.]</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span>[Year]</span> [Business name] · [Town]</p>
+    </div>
+  </footer>
+</body>
+</html>
