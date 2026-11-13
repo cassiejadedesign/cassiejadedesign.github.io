@@ -4,25 +4,27 @@
 
 :root {
   /* colours */
-  --color-bg: #fafafa;
-  --color-surface: #ffffff;
-  --color-text: #1f1f1f;
-  --color-muted: #595959;
-  --color-border: #dcdcdc;
-  --color-accent: #1f1f1f;
+  --color-bg: #F1F1E8;
+  --color-surface: #FBFBF6;
+  --color-text: #2A2A26;
+  --color-muted: #5C5C54;
+  --color-border: #D5D8C6;
+  --color-sage: #B9C6A3;
+  --color-accent: #C62F24;
   --color-accent-contrast: #ffffff;
 
   /* type */
-  --font-heading: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-accent: "Instrument Serif", Georgia, serif;
+  --font-body: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --step--1: 0.875rem;
   --step-0: 1rem;
   --step-1: 1.25rem;
   --step-2: 1.563rem;
   --step-3: 1.953rem;
-  --step-4: clamp(1.5rem, 0.8rem + 3vw, 3.4rem);
+  --step-4: clamp(1.7rem, 1rem + 3.6vw, 3.4rem);
   --leading-tight: 1.15;
-  --leading-body: 1.6;
+  --leading-body: 1.7;
 
   /* space */
   --space-1: 0.25rem;
@@ -33,7 +35,8 @@
   --space-6: 4rem;
 
   /* shape */
-  --radius: 6px;
+  --radius: 10px;
+  --radius-pill: 999px;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.06);
   --max-width: 68rem;
   --measure: 38rem;
@@ -91,15 +94,15 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header .container {
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
 }
-.brand { font-family: var(--font-heading); font-weight: 700; text-decoration: none; }
+.brand { font-family: var(--font-heading); font-weight: 600; letter-spacing: -0.02em; color: var(--color-accent); text-decoration: none; }
 
 /* buttons */
 .button {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: var(--tap); padding: var(--space-2) var(--space-4);
   background: var(--color-accent); color: var(--color-accent-contrast);
-  border: 0; border-radius: var(--radius);
-  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+  border: 0; border-radius: var(--radius-pill);
+  font: inherit; font-weight: 500; text-decoration: none; cursor: pointer;
 }
 .button--quiet {
   background: transparent; color: var(--color-text);
@@ -107,12 +110,13 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* hero */
-.hero { padding-block: var(--space-6); }
-.hero .lede { font-size: var(--step-1); color: var(--color-muted); }
-.hero .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+.hero { padding-block: var(--space-6); text-align: center; }
+.hero .lede { font-size: var(--step-1); color: var(--color-muted); margin-inline: auto; }
+.hero .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3); margin-top: var(--space-4); }
 
 /* hero heading: each sentence on its own line, with room to breathe */
-.hero h1 { line-height: 1.4; margin-bottom: var(--space-4); }
+.hero h1 { line-height: 1.3; font-weight: 500; letter-spacing: -0.02em; max-width: 40rem; margin: 0 auto var(--space-4); }
+.hero h1 em { font-family: var(--font-accent); font-weight: 400; font-size: 1.12em; letter-spacing: 0; }
 .hero h1 .beat { display: block; }
 
 /* services: a list, not identical cards */
