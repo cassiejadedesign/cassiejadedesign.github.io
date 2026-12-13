@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CassieJadeDesign | Simple websites for tradies and small businesses</title>
-  <meta name="description" content="CassieJadeDesign builds simple websites for tradies and small service businesses. Email to get started.">
+  <meta name="description" content="CassieJadeDesign builds simple websites for tradies and small service businesses. Get in touch to get started.">
   <meta property="og:title" content="CassieJadeDesign">
   <meta property="og:description" content="Simple websites for tradies and small service businesses.">
   <meta property="og:image" content="images/share.jpg">
@@ -26,7 +26,7 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="#main">CassieJadeDesign</a>
-      <a class="button" href="mailto:cassiejadedesign@gmail.com" aria-label="Let's Build! Email Cassie">Let's Build!</a>
+      <a class="button" href="#contact">Let's Build!</a>
     </div>
   </header>
 
@@ -36,7 +36,7 @@
         <h1 id="hero-title"><span class="beat">Delightfully <em>easy</em> for your customers.</span> <span class="beat">A <em>breeze</em> for you.</span> <span class="beat"><em>Get back to it.</em></span></h1>
         <p class="lede">Simple websites for tradies and small service businesses. I'll do what I love, so you can get back to what you love <em>(we both know it's not fiddling with websites)</em>.</p>
         <div class="actions">
-          <a class="button" href="mailto:cassiejadedesign@gmail.com" aria-label="Let's Build! Email Cassie">Let's Build!</a>
+          <a class="button" href="#contact">Let's Build!</a>
         </div>
       </div>
     </section>
@@ -60,12 +60,22 @@
       </div>
     </section>
 
-    <section class="section closing" aria-labelledby="closing-title">
+    <section class="section closing" id="contact" aria-labelledby="closing-title">
       <div class="container">
         <h2 id="closing-title">Got <em>better</em> things to do?</h2>
-        <div class="actions">
-          <a class="button" href="mailto:cassiejadedesign@gmail.com" aria-label="Let's Build! Email Cassie">Let's Build!</a>
-        </div>
+        <form class="form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="[ACCESS KEY]">
+          <input type="hidden" name="subject" value="New message from the website">
+          <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <label for="message">What do you need?</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="button" type="submit">Send message</button>
+          <p class="form-note">Your details are only used to reply to you.</p>
+        </form>
       </div>
     </section>
   </main>
