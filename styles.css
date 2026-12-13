@@ -1,5 +1,4 @@
-/* Starter stylesheet: neutral on purpose.
-   /design-direction replaces the tokens below with the site's own.
+/* CassieJadeDesign. Tokens come from design.md.
    Every colour, size and space in this file uses a token. */
 
 :root {
@@ -94,7 +93,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header .container {
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
 }
-.brand { font-family: var(--font-heading); font-weight: 600; letter-spacing: -0.02em; color: var(--color-accent); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; min-height: var(--tap); font-family: var(--font-heading); font-weight: 600; letter-spacing: -0.02em; color: var(--color-accent); text-decoration: none; }
 
 /* buttons */
 .button {
